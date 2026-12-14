@@ -1,4 +1,4 @@
-# **Business Sales Performance Analytics**
+<img width="959" height="474" alt="dashboard" src="https://github.com/user-attachments/assets/1380b924-9a5e-4eed-847b-c8c07147de55" /># **Business Sales Performance Analytics**
 
 
 
@@ -120,3 +120,7 @@ Task\_1\_Business\_Sales\_Analytics/
 
 An interactive Power BI dashboard providing insights into business sales, profitability, regional performance, and product trends.
 
+  
+## Dashboard Preview
+
+![Business Sales Performance Dashboard](dashboard.png)
