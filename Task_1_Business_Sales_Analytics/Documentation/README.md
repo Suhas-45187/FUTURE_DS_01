@@ -1,4 +1,4 @@
-<img width="959" height="474" alt="dashboard" src="https://github.com/user-attachments/assets/1380b924-9a5e-4eed-847b-c8c07147de55" /># **Business Sales Performance Analytics**
+# **Business Sales Performance Analytics**
 
 
 
